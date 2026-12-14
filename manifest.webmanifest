@@ -1,0 +1,12 @@
+{
+  "name": "EFUTZ — Futebol Offline",
+  "short_name": "EFUTZ",
+  "description": "Futebol offline: amistoso, carreira e treinamento.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080d0a",
+  "theme_color": "#080d0a",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
